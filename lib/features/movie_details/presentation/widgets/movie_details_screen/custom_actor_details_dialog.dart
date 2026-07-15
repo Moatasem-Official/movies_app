@@ -2,7 +2,6 @@ import 'dart:ui';
 
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import '../../../../../core/utils/app_constants.dart';
 import '../../../domain/entities/movie_cast_entity.dart';
 import 'custom_actor_dialog_row_item.dart';
@@ -22,7 +21,7 @@ class CustomActorDetailsDialog extends StatelessWidget {
     return BackdropFilter(
       filter: ImageFilter.blur(sigmaX: 5, sigmaY: 5),
       child: Dialog(
-        backgroundColor: Colors.grey.shade900.withOpacity(0.9),
+        backgroundColor: Colors.grey.shade900.withValues(alpha: 0.9),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 24, 20, 16),
@@ -36,7 +35,8 @@ class CustomActorDetailsDialog extends StatelessWidget {
                   shape: BoxShape.circle,
                   boxShadow: [
                     BoxShadow(
-                        color: Colors.black.withOpacity(0.5), blurRadius: 10)
+                        color: Colors.black.withValues(alpha: 0.5),
+                        blurRadius: 10)
                   ],
                 ),
                 child: ClipOval(
@@ -48,7 +48,7 @@ class CustomActorDetailsDialog extends StatelessWidget {
               ),
               const SizedBox(height: 16),
               Text(
-                actor.name ?? S.of(context).notAvailable,
+                actor.name,
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                     color: Colors.white,
@@ -58,7 +58,7 @@ class CustomActorDetailsDialog extends StatelessWidget {
               const SizedBox(height: 4),
               Text(
                 S.of(context).asPlusActorCharacter(
-                    actor.character ?? S.of(context).unknown),
+                    actor.character),
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: Colors.grey.shade400,
@@ -78,14 +78,13 @@ class CustomActorDetailsDialog extends StatelessWidget {
               CustomActorDialogRowItem(
                 icon: Icons.work_outline,
                 label: S.of(context).knownFor,
-                value: actor.knownForDepartment ?? S.of(context).unknown,
+                value: actor.knownForDepartment,
               ),
               const SizedBox(height: 10),
               CustomActorDialogRowItem(
                 icon: Icons.trending_up_rounded,
                 label: S.of(context).popularity,
-                value: actor.popularity.toStringAsFixed(2) ??
-                    S.of(context).unknown,
+                value: actor.popularity.toStringAsFixed(2),
               ),
               const SizedBox(height: 24),
               SizedBox(
@@ -93,7 +92,7 @@ class CustomActorDetailsDialog extends StatelessWidget {
                 child: TextButton(
                   style: TextButton.styleFrom(
                     foregroundColor: Colors.white,
-                    backgroundColor: Colors.white.withOpacity(0.1),
+                    backgroundColor: Colors.white.withValues(alpha: 0.1),
                     padding: const EdgeInsets.symmetric(vertical: 12),
                     shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(12)),

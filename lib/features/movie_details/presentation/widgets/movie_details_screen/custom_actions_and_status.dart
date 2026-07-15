@@ -34,7 +34,7 @@ class CustomActionsAndStatus extends StatelessWidget {
                 watchlistCubit.isMovieInWatchList(movieDetailsEntity.id);
             return Container(
               decoration: BoxDecoration(
-                color: Colors.white.withOpacity(0.1),
+                color: Colors.white.withValues(alpha: 0.1),
                 shape: BoxShape.circle,
               ),
               child: IconButton(

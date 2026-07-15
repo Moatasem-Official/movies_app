@@ -49,10 +49,10 @@ class CustomCardContent extends StatelessWidget {
               height: 60,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: Colors.redAccent.withOpacity(0.6),
+                color: Colors.redAccent.withValues(alpha: 0.6),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.redAccent.withOpacity(0.5),
+                    color: Colors.redAccent.withValues(alpha: 0.5),
                     spreadRadius: 2,
                     blurRadius: 10,
                   ),
@@ -71,7 +71,7 @@ class CustomCardContent extends StatelessWidget {
                 child: Container(
                   padding: const EdgeInsets.all(5),
                   decoration: BoxDecoration(
-                    color: Colors.green.withOpacity(0.8),
+                    color: Colors.green.withValues(alpha: 0.8),
                     borderRadius: BorderRadius.circular(8),
                   ),
                   child: Text(

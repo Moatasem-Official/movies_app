@@ -31,6 +31,7 @@ class CustomLanguageDialog extends StatelessWidget {
           onTap: () {
             context.read<LocaleCubit>().changeLocale(const Locale('en'));
             Future.delayed(const Duration(seconds: 1), () {
+              if (!context.mounted) return;
               Navigator.pop(context);
             });
           },
@@ -51,6 +52,7 @@ class CustomLanguageDialog extends StatelessWidget {
           onTap: () {
             context.read<LocaleCubit>().changeLocale(const Locale('ar'));
             Future.delayed(const Duration(seconds: 1), () {
+              if (!context.mounted) return;
               Navigator.pop(context);
             });
           },

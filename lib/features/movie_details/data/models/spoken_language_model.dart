@@ -1,3 +1,4 @@
+// ignore_for_file: overridden_fields
 import 'package:freezed_annotation/freezed_annotation.dart';
 import '../../domain/entities/spoken_language_entity.dart';
 part 'spoken_language_model.g.dart';

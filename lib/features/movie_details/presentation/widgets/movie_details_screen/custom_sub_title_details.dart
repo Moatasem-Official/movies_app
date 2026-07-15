@@ -30,7 +30,7 @@ class CustomSubTitleDetails extends StatelessWidget {
             const SizedBox(height: 20),
 
             // فاصل بصري
-            Divider(color: Colors.white.withOpacity(0.2), thickness: 1),
+            Divider(color: Colors.white.withValues(alpha: 0.2), thickness: 1),
             const SizedBox(height: 20),
 
             // الجزء الثالث: جدول الإحصائيات (ميزانية، إيرادات، إلخ)

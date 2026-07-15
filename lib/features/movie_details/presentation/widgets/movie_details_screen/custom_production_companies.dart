@@ -50,7 +50,7 @@ class CustomProductionCompanies extends StatelessWidget {
                       padding: const EdgeInsets.all(8),
                       decoration: BoxDecoration(
                         color: Colors.white
-                            .withOpacity(0.9), // خلفية بيضاء للشعارات
+                            .withValues(alpha: 0.9), // خلفية بيضاء للشعارات
                         borderRadius: BorderRadius.circular(8),
                       ),
                       child: Center(

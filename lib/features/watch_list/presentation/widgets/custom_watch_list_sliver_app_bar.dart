@@ -100,6 +100,7 @@ class CustomWatchListSliverAppBar extends StatelessWidget {
                                   },
                                 );
 
+                                if (!context.mounted) return;
                                 if (shouldClear == true) {
                                   context
                                       .read<
@@ -122,7 +123,7 @@ class CustomWatchListSliverAppBar extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.bold,
-                    color: Colors.white.withOpacity(0.9),
+                    color: Colors.white.withValues(alpha: 0.9),
                   ),
                 ),
                 Container(),

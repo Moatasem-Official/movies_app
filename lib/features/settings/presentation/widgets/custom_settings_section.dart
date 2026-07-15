@@ -1,4 +1,3 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import '../screens/settings_screen.dart';
 
@@ -19,7 +18,7 @@ class CustomSettingsSection extends StatelessWidget {
           child: Text(
             title.toUpperCase(),
             style: TextStyle(
-              color: Colors.white.withOpacity(0.6),
+              color: Colors.white.withValues(alpha: 0.6),
               fontWeight: FontWeight.bold,
               fontSize: 12,
               letterSpacing: 1.2,

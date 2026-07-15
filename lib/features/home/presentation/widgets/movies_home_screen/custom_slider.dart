@@ -15,7 +15,6 @@ import '../../../../../core/utils/app_router.dart';
 import '../../../../../core/errors/failure.dart';
 import '../../../../watch_list/presentation/controllers/cubit/add_movie_to_watch_list_as_local_data_cubit.dart';
 import '../../../../../generated/l10n.dart';
-import 'package:skeletonizer/skeletonizer.dart';
 
 class CustomSlider<C extends Cubit<MoviesModuleStates<List<ResultEntity>>>>
     extends StatelessWidget {

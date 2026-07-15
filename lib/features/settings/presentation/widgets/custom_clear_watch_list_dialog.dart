@@ -20,7 +20,7 @@ class CustomConfirmationDialog extends StatelessWidget {
     return BackdropFilter(
       filter: ImageFilter.blur(sigmaX: 5, sigmaY: 5),
       child: Dialog(
-        backgroundColor: Colors.grey.shade900.withOpacity(0.85),
+        backgroundColor: Colors.grey.shade900.withValues(alpha: 0.85),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
         child: Padding(
           padding: const EdgeInsets.all(24.0),

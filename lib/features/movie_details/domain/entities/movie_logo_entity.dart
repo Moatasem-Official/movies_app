@@ -4,8 +4,6 @@ class MovieLogoEntity extends BaseImageEntity {
   final double aspectRatio;
   final int height;
   final String? iso_639_1;
-  @override
-  final String? filePath;
   final int voteAverage;
   final int voteCount;
   final int width;
@@ -14,7 +12,7 @@ class MovieLogoEntity extends BaseImageEntity {
     required this.aspectRatio,
     required this.height,
     required this.iso_639_1,
-    required this.filePath,
+    required String? filePath,
     required this.voteAverage,
     required this.voteCount,
     required this.width,

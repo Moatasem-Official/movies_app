@@ -83,6 +83,7 @@ class CustomAddToWatchListCardIcon extends StatelessWidget {
               ),
             );
 
+            if (!context.mounted) return;
             if (shouldClear == true) {
               context
                   .read<AddMovieToWatchListAsLocalDataCubit>()

@@ -47,7 +47,7 @@ class CustomWatchListGrid extends StatelessWidget {
                           .removeMovieFromWatchList(movieId: result[index].id),
                       background: Container(
                         decoration: BoxDecoration(
-                          color: Colors.blueGrey.withOpacity(0.8),
+                          color: Colors.blueGrey.withValues(alpha: 0.8),
                           borderRadius: BorderRadius.circular(20),
                         ),
                         alignment: Alignment.centerRight,

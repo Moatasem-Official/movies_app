@@ -6,7 +6,6 @@ import '../../../../../core/utils/app_router.dart';
 import '../../../../../core/utils/app_constants.dart';
 import '../../../../watch_list/presentation/controllers/cubit/add_movie_to_watch_list_as_local_data_cubit.dart';
 import '../../../../watch_list/presentation/controllers/cubit/add_movie_to_watch_list_as_local_data_state.dart';
-import 'package:skeletonizer/skeletonizer.dart' hide Bone;
 
 class CustomCard extends StatelessWidget {
   const CustomCard({super.key, required this.resultEntity});

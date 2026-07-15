@@ -33,7 +33,7 @@ class CustomThumbnail extends StatelessWidget {
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(10.0),
               gradient: LinearGradient(
-                colors: [Colors.black.withOpacity(0.5), Colors.transparent],
+                colors: [Colors.black.withValues(alpha: 0.5), Colors.transparent],
                 begin: Alignment.center,
                 end: Alignment.topCenter,
               ),
@@ -41,7 +41,7 @@ class CustomThumbnail extends StatelessWidget {
           ),
           Icon(
             Icons.play_circle_fill,
-            color: Colors.white.withOpacity(0.8),
+            color: Colors.white.withValues(alpha: 0.8),
             size: 40,
           ),
         ],

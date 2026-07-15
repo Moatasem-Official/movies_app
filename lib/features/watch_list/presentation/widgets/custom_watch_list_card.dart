@@ -1,4 +1,3 @@
-import 'dart:ui';
 
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
@@ -26,8 +25,9 @@ class CustomWatchListCard extends StatelessWidget {
             fit: StackFit.expand,
             children: [
               CachedNetworkImage(
-                imageUrl:
-                    '${AppConstants.imagePathUrl}${movie.posterPath}' ?? '',
+                imageUrl: movie.posterPath != null
+                    ? '${AppConstants.imagePathUrl}${movie.posterPath}'
+                    : '',
                 fit: BoxFit.cover,
                 errorWidget: (context, error, stackTrace) => const Center(
                   child: Icon(Icons.movie, color: Colors.white24, size: 50),
@@ -36,7 +36,7 @@ class CustomWatchListCard extends StatelessWidget {
               Container(
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
-                    colors: [Colors.transparent, Colors.black.withOpacity(0.8)],
+                    colors: [Colors.transparent, Colors.black.withValues(alpha: 0.8)],
                     begin: Alignment.topCenter,
                     end: Alignment.bottomCenter,
                   ),
@@ -53,7 +53,7 @@ class CustomWatchListCard extends StatelessWidget {
                   ),
                   child: Container(
                     padding: const EdgeInsets.all(12),
-                    color: Colors.white.withOpacity(0.1),
+                    color: Colors.white.withValues(alpha: 0.1),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       mainAxisSize: MainAxisSize.min,
@@ -75,7 +75,7 @@ class CustomWatchListCard extends StatelessWidget {
                             Text(
                               movie.releaseDate.split('-')[0],
                               style: TextStyle(
-                                color: Colors.white.withOpacity(0.7),
+                                color: Colors.white.withValues(alpha: 0.7),
                                 fontSize: 12,
                               ),
                             ),

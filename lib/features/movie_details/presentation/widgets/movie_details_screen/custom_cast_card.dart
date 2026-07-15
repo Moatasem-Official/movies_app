@@ -1,10 +1,9 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import '../../../../../core/utils/app_constants.dart';
 import '../../../domain/entities/movie_cast_entity.dart';
 import 'custom_actor_details_dialog.dart';
-import '../../../../../generated/l10n.dart';
+
 
 class CustomCastCard extends StatelessWidget {
   const CustomCastCard({super.key, required this.actor});
@@ -24,7 +23,7 @@ class CustomCastCard extends StatelessWidget {
         onTap: () {
           showDialog(
             context: context,
-            barrierColor: Colors.black.withOpacity(0.5),
+            barrierColor: Colors.black.withValues(alpha: 0.5),
             builder: (context) => CustomActorDetailsDialog(actor: actor),
           );
         },
@@ -39,7 +38,7 @@ class CustomCastCard extends StatelessWidget {
                 borderRadius: BorderRadius.circular(12),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.3),
+                    color: Colors.black.withValues(alpha: 0.3),
                     spreadRadius: 2,
                     blurRadius: 8,
                     offset: const Offset(0, 4),
@@ -66,7 +65,7 @@ class CustomCastCard extends StatelessWidget {
             ),
             const SizedBox(height: 10),
             Text(
-              actor.name ?? S.of(context).unknown,
+              actor.name,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               textAlign: TextAlign.center,
@@ -78,7 +77,7 @@ class CustomCastCard extends StatelessWidget {
             ),
             const SizedBox(height: 4),
             Text(
-              actor.character ?? S.of(context).unknown,
+              actor.character,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               textAlign: TextAlign.center,

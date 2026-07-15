@@ -38,7 +38,7 @@ class CustomMoviesSearchSkeletonizerGridViewLoadingWidget
                     decoration: BoxDecoration(
                       gradient: LinearGradient(
                         colors: [
-                          Colors.black.withOpacity(0.9),
+                          Colors.black.withValues(alpha: 0.9),
                           Colors.transparent
                         ],
                         begin: Alignment.bottomCenter,

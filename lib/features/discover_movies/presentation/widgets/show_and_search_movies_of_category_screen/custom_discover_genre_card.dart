@@ -33,13 +33,13 @@ class CustomDiscoverGenreCard extends StatelessWidget {
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
             colors: [
-              genreColor.withOpacity(0.8),
-              genreColor.withOpacity(0.5),
+              genreColor.withValues(alpha: 0.8),
+              genreColor.withValues(alpha: 0.5),
             ],
           ),
           boxShadow: [
             BoxShadow(
-              color: genreColor.withOpacity(0.3),
+              color: genreColor.withValues(alpha: 0.3),
               blurRadius: 20,
               spreadRadius: 2,
               offset: const Offset(0, 10),
@@ -51,7 +51,7 @@ class CustomDiscoverGenreCard extends StatelessWidget {
           children: [
             Icon(
               genreIcon,
-              color: Colors.white.withOpacity(0.7),
+              color: Colors.white.withValues(alpha: 0.7),
               size: 50,
             ),
             const SizedBox(height: 10),
@@ -63,7 +63,7 @@ class CustomDiscoverGenreCard extends StatelessWidget {
                 fontWeight: FontWeight.bold,
                 shadows: [
                   Shadow(
-                    color: Colors.black.withOpacity(0.5),
+                    color: Colors.black.withValues(alpha: 0.5),
                     blurRadius: 5,
                     offset: const Offset(2, 2),
                   ),

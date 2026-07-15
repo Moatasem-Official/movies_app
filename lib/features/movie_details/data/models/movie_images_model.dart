@@ -1,3 +1,4 @@
+// ignore_for_file: overridden_fields
 import 'package:json_annotation/json_annotation.dart';
 import 'movie_back_drop_model.dart';
 import 'movie_logo_model.dart';
@@ -9,8 +10,11 @@ part 'movie_images_model.g.dart';
 @JsonSerializable()
 class MovieImagesModel extends MovieImagesEntity {
   final int id;
+  @override
   final List<MovieBackDropModel> backdrops;
+  @override
   final List<MovieLogoModel> logos;
+  @override
   final List<MoviePosterModel> posters;
 
   MovieImagesModel(

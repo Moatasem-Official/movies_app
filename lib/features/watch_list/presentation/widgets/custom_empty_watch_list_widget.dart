@@ -14,7 +14,7 @@ class CustomEmptyWatchListWidget extends StatelessWidget {
           Icon(
             Icons.movie_filter_outlined,
             size: 100,
-            color: Colors.white.withOpacity(0.3),
+            color: Colors.white.withValues(alpha: 0.3),
           ),
           const SizedBox(height: 20),
           Text(
@@ -22,7 +22,7 @@ class CustomEmptyWatchListWidget extends StatelessWidget {
             style: TextStyle(
               fontSize: 22,
               fontWeight: FontWeight.bold,
-              color: Colors.white.withOpacity(0.8),
+              color: Colors.white.withValues(alpha: 0.8),
             ),
           ),
           const SizedBox(height: 10),
@@ -31,7 +31,7 @@ class CustomEmptyWatchListWidget extends StatelessWidget {
             textAlign: TextAlign.center,
             style: TextStyle(
               fontSize: 16,
-              color: Colors.white.withOpacity(0.5),
+              color: Colors.white.withValues(alpha: 0.5),
             ),
           ),
         ],

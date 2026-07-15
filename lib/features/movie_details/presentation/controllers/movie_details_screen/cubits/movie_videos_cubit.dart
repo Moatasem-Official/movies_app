@@ -9,7 +9,7 @@ class MovieVideosCubit
   MovieVideosCubit(this.getMovieVideosUseCase) : super(const Idle());
 
   Future<void> getMovieVideos({required int movieId}) async {
-    emit(Loading());
+    emit(const Loading());
     final result = await getMovieVideosUseCase(movieId: movieId);
     result.fold(
       (failure) => emit(Error(failure)),

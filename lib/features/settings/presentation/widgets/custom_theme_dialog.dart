@@ -35,6 +35,7 @@ class CustomThemeDialog extends StatelessWidget {
             onTap: () {
               context.read<ThemeCubit>().changeTheme(ThemeMode.light);
               Future.delayed(const Duration(seconds: 1), () {
+                if (!context.mounted) return;
                 Navigator.pop(context);
               });
             },
@@ -53,6 +54,7 @@ class CustomThemeDialog extends StatelessWidget {
             onTap: () {
               context.read<ThemeCubit>().changeTheme(ThemeMode.dark);
               Future.delayed(const Duration(seconds: 1), () {
+                if (!context.mounted) return;
                 Navigator.pop(context);
               });
             },

@@ -37,12 +37,12 @@ class CustomChipList extends StatelessWidget {
                     .map(
                       (item) => Chip(
                         label: Text(item),
-                        backgroundColor: Colors.white.withOpacity(0.1),
+                        backgroundColor: Colors.white.withValues(alpha: 0.1),
                         labelStyle: const TextStyle(
                           color: Colors.white,
                           fontWeight: FontWeight.w500,
                         ),
-                        side: BorderSide(color: Colors.white.withOpacity(0.2)),
+                        side: BorderSide(color: Colors.white.withValues(alpha: 0.2)),
                         padding: const EdgeInsets.symmetric(
                           horizontal: 8,
                           vertical: 4,

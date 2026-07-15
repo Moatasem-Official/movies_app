@@ -1,4 +1,3 @@
-import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../core/cubits/Movies_Module_States/movies_module_states.dart';
@@ -17,7 +16,6 @@ import '../widgets/skeletonizer_loading_widgets/custom_movies_search_skeletonize
 import '../../../watch_list/presentation/controllers/cubit/add_movie_to_watch_list_as_local_data_cubit.dart';
 import '../../../watch_list/presentation/controllers/cubit/add_movie_to_watch_list_as_local_data_state.dart';
 import '../../../../generated/l10n.dart';
-import 'package:skeletonizer/skeletonizer.dart' hide Bone;
 
 class SearchAllMoviesScreen extends StatefulWidget {
   const SearchAllMoviesScreen({super.key});

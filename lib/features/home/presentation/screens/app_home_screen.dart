@@ -51,7 +51,7 @@ class _AppHomeScreenState extends State<AppHomeScreen> {
           color: Colors.white,
           fontWeight: FontWeight.bold,
         ),
-        backgroundColor: Colors.black.withOpacity(0.85),
+        backgroundColor: Colors.black.withValues(alpha: 0.85),
         navigationBarButtons: <NavigationBarButton>[
           NavigationBarButton(
             text: S.of(context).home,

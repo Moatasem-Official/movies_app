@@ -47,7 +47,7 @@ class MovieCard extends StatelessWidget {
             Container(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
-                  colors: [Colors.black.withOpacity(0.9), Colors.transparent],
+                  colors: [Colors.black.withValues(alpha: 0.9), Colors.transparent],
                   begin: Alignment.bottomCenter,
                   end: Alignment.center,
                 ),
@@ -76,7 +76,7 @@ class MovieCard extends StatelessWidget {
                       Text(
                         movie.releaseDate.split('-')[0],
                         style: TextStyle(
-                          color: Colors.white.withOpacity(0.8),
+                          color: Colors.white.withValues(alpha: 0.8),
                           fontSize: 14,
                         ),
                       ),
@@ -86,7 +86,7 @@ class MovieCard extends StatelessWidget {
                       Text(
                         movie.voteAverage.toStringAsFixed(1).toString(),
                         style: TextStyle(
-                          color: Colors.white.withOpacity(0.8),
+                          color: Colors.white.withValues(alpha: 0.8),
                           fontSize: 14,
                         ),
                       ),

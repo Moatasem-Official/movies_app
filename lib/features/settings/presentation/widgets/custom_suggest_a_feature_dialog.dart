@@ -1,6 +1,5 @@
 import 'dart:ui';
 
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import '../../../../generated/l10n.dart';
 
@@ -64,7 +63,7 @@ class _SuggestFeatureBottomSheetState extends State<SuggestFeatureBottomSheet> {
         child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
           decoration: BoxDecoration(
-            color: Colors.grey.shade900.withOpacity(0.8),
+            color: Colors.grey.shade900.withValues(alpha: 0.8),
             borderRadius: const BorderRadius.only(
               topLeft: Radius.circular(24),
               topRight: Radius.circular(24),
@@ -105,7 +104,7 @@ class _SuggestFeatureBottomSheetState extends State<SuggestFeatureBottomSheet> {
                   hintText: S.of(context).describeYourIdea,
                   hintStyle: TextStyle(color: Colors.grey.shade500),
                   filled: true,
-                  fillColor: Colors.black.withOpacity(0.2),
+                  fillColor: Colors.black.withValues(alpha: 0.2),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(12),
                     borderSide: BorderSide.none,

@@ -32,18 +32,18 @@ class CustomVideoCardWidget extends StatelessWidget {
             margin: const EdgeInsets.symmetric(vertical: 8),
             decoration: BoxDecoration(
               color: isSelected
-                  ? Colors.deepPurple.withOpacity(0.3)
-                  : Colors.black.withOpacity(0.2),
+                  ? Colors.deepPurple.withValues(alpha: 0.3)
+                  : Colors.black.withValues(alpha: 0.2),
               borderRadius: BorderRadius.circular(15.0),
               border: Border.all(
                 color: isSelected
-                    ? Colors.deepPurple.withOpacity(0.6)
-                    : Colors.white.withOpacity(0.2),
+                    ? Colors.deepPurple.withValues(alpha: 0.6)
+                    : Colors.white.withValues(alpha: 0.2),
                 width: 1.5,
               ),
               boxShadow: [
                 BoxShadow(
-                  color: Colors.black.withOpacity(0.2),
+                  color: Colors.black.withValues(alpha: 0.2),
                   spreadRadius: 2,
                   blurRadius: 10,
                   offset: const Offset(0, 5),

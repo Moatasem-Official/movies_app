@@ -27,7 +27,6 @@ import '../widgets/movie_videos_slider/custom_movie_videos_slider.dart';
 import '../widgets/movie_details_screen/custom_sub_title_details.dart';
 import '../../../../core/utils/app_constants.dart';
 import '../../../../generated/l10n.dart';
-import 'package:skeletonizer/skeletonizer.dart' hide Bone;
 
 class MovieDetailsScreen extends StatelessWidget {
   const MovieDetailsScreen({super.key, required this.movie});

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 
 class EmptyStateWidget extends StatelessWidget {
   const EmptyStateWidget({super.key, required this.message});

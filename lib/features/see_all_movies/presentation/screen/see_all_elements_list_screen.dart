@@ -110,6 +110,7 @@ class _SeeAllElementsListScreenState extends State<SeeAllElementsListScreen> {
         listener: (context, state) {
           if (state is Connected) {
             Future.delayed(const Duration(milliseconds: 500), () {
+              if (!context.mounted) return;
               final moviesCubit = context.read<SeeAllMoviesCubit>();
               final state = moviesCubit.state;
               if (state is Error || state is Idle) {
