@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="screenshots/Movify/Grey%20Orange%20Minimalist%20Film%20Production%20Logo_3_2.png" alt="Movify Logo" width="300"/>
+  <img src="assets/logo/Grey_Orange_Minimalist_Film_Production_Logo-removebg-preview.png" alt="Movify Logo" width="300"/>
   <h1>Movify | Movies App 🎬</h1>
   <p>A comprehensive Flutter application for movie enthusiasts, built with Clean Architecture, BLoC, and modern UI/UX practices.</p>
 </div>
