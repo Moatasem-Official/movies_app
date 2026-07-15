@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo/Grey_Orange_Minimalist_Film_Production_Logo-removebg-preview.png" alt="Movify Logo" width="500"/>
+  <img src="assets/logo/Grey_Orange_Minimalist_Film_Production_Logo-removebg-preview.png" alt="Movify Logo" width="250"/>
 </div>
 
 <h1 align="center">Movify | Movies App 🎬</h1>
