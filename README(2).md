@@ -1,0 +1,220 @@
+# Movify 🎬
+
+**Movify** is a modern Flutter movie discovery application built with **Clean Architecture** and a **feature-first** approach.  
+It allows users to explore movies, view detailed information, watch trailers, search content, and manage a personal watchlist — all powered by The Movie Database (TMDB) API.
+
+---
+
+## ✨ Features
+
+- 🏠 **Home** – Discover trending, popular, and now-playing movies
+- 🔍 **Search** – Fast and responsive movie search
+- 🎞️ **Movie Details** – Full information including overview, rating, genres, and cast
+- ▶️ **Movie Videos** – Watch trailers and related videos
+- 📋 **See All Movies** – Browse complete lists of movies by category
+- ❤️ **Watchlist** – Save movies to watch later (local storage)
+- 🌐 **Multi-language Support** – Localization with English & Arabic
+- ⚙️ **Settings** – Theme and language preferences
+- 🚀 **Splash Screen** – Smooth app launch experience
+- 📶 **Network Handling** – Proper handling of internet connectivity and reconnection
+
+---
+
+## 🛠️ Tech Stack
+
+| Category              | Technology                          |
+|-----------------------|-------------------------------------|
+| Framework             | Flutter                             |
+| Language              | Dart                                |
+| Architecture          | Clean Architecture (Feature-first)  |
+| State Management      | Cubit / BLoC                        |
+| Networking            | Dio                                 |
+| Local Storage         | Shared Preferences / Hive (Watchlist)|
+| Localization          | Flutter Intl / easy_localization    |
+| Code Generation       | build_runner, freezed, json_serializable |
+| Dependency Injection  | GetIt                               |
+| UI Components         | Cached Network Image, Shimmer, Carousel |
+| API                   | The Movie Database (TMDB)           |
+
+---
+
+## 🏗️ Architecture
+
+Movify follows **Clean Architecture** principles with a clear separation of concerns:
+
+- **Presentation Layer** → UI (Screens + Widgets) + Cubits
+- **Domain Layer** → Entities + Use Cases + Repository Interfaces
+- **Data Layer** → Models + Data Sources (Remote/Local) + Repository Implementations
+
+The project uses a **Feature-first** structure, making each feature independent and scalable.
+
+---
+
+## 📁 Project Structure
+
+```text
+lib/
+├── core/
+│   ├── cubits/          # Shared Cubits (Network, Theme, Locale...)
+│   ├── entities/        # Shared domain entities
+│   ├── errors/          # Failures & Exception handling
+│   ├── models/          # Shared data models
+│   ├── network/         # Dio client, API endpoints, interceptors
+│   └── utils/           # Helpers, constants, extensions
+│
+├── features/
+│   ├── discover_movies/
+│   ├── home/
+│   ├── movie_details/
+│   ├── movie_videos/
+│   ├── movies_search/
+│   ├── see_all_movies/
+│   ├── settings/
+│   ├── splash/
+│   └── watch_list/
+│
+├── generated/           # Auto-generated localization files
+├── l10n/                # Localization resources (.arb files)
+└── main.dart
+```
+
+### 📂 Main Directories
+
+- `core/cubits/` — Shared Cubits used across different parts of the application  
+- `core/entities/` — Shared domain entities  
+- `core/errors/` — Shared error and failure handling  
+- `core/models/` — Shared data models  
+- `core/network/` — Networking and API-related infrastructure  
+- `core/utils/` — Common utilities and reusable helpers  
+- `features/` — Feature-based modules containing the application's movie functionality  
+- `generated/` — Automatically generated localization files  
+- `l10n/` — Localization resources  
+- `main.dart` — Application entry point  
+
+---
+
+## 📸 Screenshots
+
+> Add your screenshots here (recommended folder: `screenshots/`)
+
+| Home | Movie Details | Search | Watchlist |
+|------|---------------|--------|-----------|
+| ![Home](screenshots/home.png) | ![Details](screenshots/details.png) | ![Search](screenshots/search.png) | ![Watchlist](screenshots/watchlist.png) |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Flutter SDK (latest stable)
+- Dart SDK
+- Android Studio / VS Code
+- A TMDB API Key → [Get one here](https://www.themoviedb.org/settings/api)
+
+### Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/your-username/movify.git
+cd movify
+```
+
+2. **Install dependencies**
+```bash
+flutter pub get
+```
+
+3. **Configure API Key**
+
+Create a file or update the constants file with your TMDB API key:
+
+```dart
+// Example location: lib/core/network/api_constants.dart
+const String apiKey = 'YOUR_TMDB_API_KEY';
+const String baseUrl = 'https://api.themoviedb.org/3';
+```
+
+4. **Generate code** (if needed)
+```bash
+flutter pub run build_runner build --delete-conflicting-outputs
+```
+
+5. **Run the app**
+```bash
+flutter run
+```
+
+---
+
+## 🔑 API Configuration
+
+This project uses **The Movie Database (TMDB) API**.
+
+1. Create an account on [TMDB](https://www.themoviedb.org/)
+2. Go to Settings → API → Request an API Key
+3. Add the key in the appropriate constants/network file
+4. Never commit your real API key to a public repository
+
+---
+
+## 🧪 Testing
+
+The project includes a `test/` folder.
+
+Run tests with:
+
+```bash
+flutter test
+```
+
+---
+
+## 📦 Build
+
+### Android
+```bash
+flutter build apk --release
+# or
+flutter build appbundle --release
+```
+
+### iOS
+```bash
+flutter build ios --release
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to open issues or submit pull requests.
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 👨‍💻 Author
+
+**Moatasem Nagy Helal**  
+Flutter Developer | Mobile Application Developer
+
+- GitHub: [Moatasem-Official](https://github.com/Moatasem-Official)
+- LinkedIn: [eng-moatasem-nagy](https://www.linkedin.com/in/eng-moatasem-nagy)
+
+---
+
+## ⭐ Support
+
+If you found this project useful, please consider giving it a ⭐ on GitHub!
+```
