@@ -125,11 +125,133 @@ lib/
 
 ## 📸 Screenshots
 
-> Add your screenshots here (recommended folder: `screenshots/`)
+<table>
+<tr>
+<td align="center">
 
-| Home | Movie Details | Search | Watchlist |
-|------|---------------|--------|-----------|
-| ![Home](screenshots/home.png) | ![Details](screenshots/details.png) | ![Search](screenshots/search.png) | ![Watchlist](screenshots/watchlist.png) |
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-37-16-94_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-37-41-94_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-37-49-42_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-38-02-20_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-38-29-53_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-38-38-48_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-38-47-79_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-38-56-67_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-39-06-92_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-39-12-32_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-39-21-15_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-39-25-63_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-39-37-50_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-39-50-17_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-40-03-84_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-40-08-27_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-40-13-35_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-40-24-42_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-40-44-25_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2025-11-18-15-41-07-61_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+<td align="center">
+
+<img src="screenshots/Movify/Screenshot_2026-07-14-17-32-06-52_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="250">
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -248,3 +370,4 @@ Flutter Developer | Mobile Application Developer
 
 If you found this project useful, please consider giving it a ⭐ on GitHub!
 ```
+
