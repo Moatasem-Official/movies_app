@@ -1,7 +1,37 @@
-# Movify 🎬
+<div align="center">
 
-**Movify** is a modern Flutter movie discovery application built with **Clean Architecture** and a **feature-first** approach.  
-It allows users to explore movies, view detailed information, watch trailers, search content, and manage a personal watchlist — all powered by The Movie Database (TMDB) API.
+<img src="assets/logo/Grey_Orange_Minimalist_Film_Production_Logo-removebg-preview.png"
+     width="300"
+     alt="Movify Logo"/>
+
+# Movify | Movies App 🎬
+
+### Flutter Movie Discovery Application
+
+A modern Flutter application designed to provide a complete movie discovery experience, from exploring trending and popular titles to viewing detailed movie information and managing a personalized watchlist.
+
+Built with **Flutter and Dart**, the project follows **Clean Architecture** and uses **BLoC / Cubit** for state management, with a focus on scalability, maintainability, performance, and responsive UI/UX.
+
+<p>
+  <strong>Flutter</strong> •
+  <strong>Dart</strong> •
+  <strong>Clean Architecture</strong> •
+  <strong>BLoC / Cubit</strong> •
+  <strong>Dio / Retrofit</strong> •
+  <strong>Hive</strong>
+</p>
+
+</div>
+
+## 📝 Description
+
+**Movify** is a feature-rich Flutter application built for movie enthusiasts who want to discover, search, and explore movies through a clean and engaging interface.
+
+The application allows users to explore **Now Playing, Popular, Top Rated, and Upcoming** movies, browse movies by genre, search for specific titles, and view detailed movie information including **overview, ratings, cast, crew, similar movies, images, and videos**.
+
+Users can also maintain a personalized **Watchlist** with local storage support, switch between **Light and Dark themes**, and use the application in both **English and Arabic** with full **RTL / LTR** support.
+
+The project was developed with a strong focus on **Clean Code, Clean Architecture, separation of concerns, reusable components, reliable state management, and a smooth user experience**.
 
 ---
 
