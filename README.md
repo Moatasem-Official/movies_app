@@ -52,19 +52,25 @@ The project was developed with a strong focus on **Clean Code, Clean Architectur
 
 ## 🛠️ Tech Stack
 
-| Category              | Technology                          |
-|-----------------------|-------------------------------------|
-| Framework             | Flutter                             |
-| Language              | Dart                                |
-| Architecture          | Clean Architecture (Feature-first)  |
-| State Management      | Cubit / BLoC                        |
-| Networking            | Dio                                 |
-| Local Storage         | Shared Preferences / Hive (Watchlist)|
-| Localization          | Flutter Intl / easy_localization    |
-| Code Generation       | build_runner, freezed, json_serializable |
-| Dependency Injection  | GetIt                               |
-| UI Components         | Cached Network Image, Shimmer, Carousel |
-| API                   | The Movie Database (TMDB)           |
+| Category | Technology |
+|---|---|
+| **Framework** | Flutter |
+| **Language** | Dart |
+| **Architecture** | Clean Architecture (Feature-first) |
+| **State Management** | BLoC / Cubit |
+| **Networking** | Dio + Retrofit |
+| **Local Storage** | Hive + Shared Preferences |
+| **Dependency Injection** | GetIt |
+| **Data & Code Generation** | Freezed + JSON Serializable + build_runner |
+| **Functional Programming** | Dartz |
+| **Localization** | Flutter Intl / intl_utils |
+| **Image Handling** | Cached Network Image |
+| **Network Monitoring** | Connectivity Plus + Internet Connection Checker |
+| **Video Playback** | YouTube Player |
+| **UI & Animations** | Flutter Animate + Lottie |
+| **Loading States** | Skeletonizer + Shimmer |
+| **UI Components** | Carousel Slider + Photo View |
+| **Responsive Development** | Device Preview + Responsive Navigation Bar |
 
 ---
 
