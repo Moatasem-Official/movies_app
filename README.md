@@ -1,27 +1,50 @@
 <div align="center">
-  <img src="assets/logo/Grey_Orange_Minimalist_Film_Production_Logo-removebg-preview.png" alt="Movify Logo" width="250"/>
-</div>
 
-<h1 align="center">Movify | Movies App 🎬</h1>
-<p align="center">A comprehensive Flutter application for movie enthusiasts, built with Clean Architecture, BLoC, and modern UI/UX practices.</p>
+<img src="assets/logo/Grey_Orange_Minimalist_Film_Production_Logo-removebg-preview.png"
+     width="300"
+     alt="Movify Logo"/>
+
+# Movify | Movies App 🎬
+
+### Flutter Movie Discovery Application
+
+A modern Flutter application designed to provide a complete movie discovery experience, from exploring trending and popular titles to viewing detailed movie information and managing a personalized watchlist.
+
+Built with **Flutter and Dart**, the project follows **Clean Architecture** and uses **BLoC / Cubit** for state management, with a focus on scalability, maintainability, performance, and responsive UI/UX.
+
+<p>
+  <strong>Flutter</strong> •
+  <strong>Dart</strong> •
+  <strong>Clean Architecture</strong> •
+  <strong>BLoC / Cubit</strong> •
+  <strong>Dio / Retrofit</strong> •
+  <strong>Hive</strong>
+</p>
+
+</div>
 
 ## 📝 Description
 
-Movify is a robust and visually stunning Flutter-based application designed to provide a seamless and engaging movie browsing experience. Whether you're looking for the latest releases, top-rated classics, or trending blockbusters, Movify has it all. It allows users to explore movies by genre, search intelligently, view detailed movie information (including cast, crew, ratings, and trailers), and maintain a personalized Watchlist locally.
+**Movify** is a feature-rich Flutter application built for movie enthusiasts who want to discover, search, and explore movies through a clean and engaging interface.
 
-This project was built emphasizing **Clean Code**, **Clean Architecture**, and high performance using state-of-the-art Flutter packages.
+The application allows users to explore **Now Playing, Popular, Top Rated, and Upcoming** movies, browse movies by genre, search for specific titles, and view detailed movie information including **overview, ratings, cast, crew, similar movies, images, and videos**.
+
+Users can also maintain a personalized **Watchlist** with local storage support, switch between **Light and Dark themes**, and use the application in both **English and Arabic** with full **RTL / LTR** support.
+
+The project was developed with a strong focus on **Clean Code, Clean Architecture, separation of concerns, reusable components, reliable state management, and a smooth user experience**.
 
 ## ✨ Features
 
-- **Explore Movies:** Browse Now Playing, Popular, Top Rated, and Upcoming movies effortlessly.
-- **In-Depth Details:** View comprehensive details including plot overview, cast & crew, similar movies, and high-quality image galleries.
-- **Smart Search:** Real-time, responsive search functionality to find your favorite movies instantly.
-- **Genres Filtering:** Discover movies customized to specific categories like Action, Comedy, Drama, and more.
-- **Watchlist (Offline Support):** Save movies to a personal watchlist using local database storage (Hive) for offline access.
-- **Localization:** Full support for both **English** and **Arabic** (RTL & LTR) for a global audience.
-- **Theming:** Seamless toggling between **Dark** and **Light** modes, with preferences saved locally.
-- **Modern UI/UX:** Sleek, responsive design utilizing micro-animations, skeleton loaders, and intuitive navigation.
-- **Network Handling:** Custom alerts and screens when internet connectivity is lost, complete with retry mechanisms.
+- **🎬 Movie Discovery:** Explore Now Playing, Popular, Top Rated, and Upcoming movies.
+- **🔎 Smart Search:** Search for movies with a responsive and user-friendly search experience.
+- **🎭 Genre Filtering:** Browse and discover movies based on different genres.
+- **📖 Movie Details:** View movie overview, ratings, genres, cast, crew, similar movies, images, and videos.
+- **❤️ Watchlist:** Save favorite movies to a personalized local Watchlist using Hive.
+- **🌍 Localization:** Full English and Arabic support with RTL / LTR layouts.
+- **🌓 Theme Management:** Switch between Light and Dark modes with locally persisted preferences.
+- **✨ Modern UI/UX:** Responsive layouts, smooth animations, carousel components, and skeleton loading states.
+- **🌐 Network Handling:** Handle connectivity issues with dedicated error states and retry mechanisms.
+- **⚡ Local Data:** Persist selected application data locally for a smoother and more reliable experience.
 
 ## 🛠️ Tech Stack & Architecture
 
