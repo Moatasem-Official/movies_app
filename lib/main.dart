@@ -93,7 +93,7 @@ class _MyAppState extends State<MyApp> {
                 builder: (context, child) {
                   return BlocListener<NetworkCubit, NetworkState>(
                     listener: (context, state) {
-                      // 🟡 متعرضش أي SnackBar أثناء التهيئة
+                      // Do not show any SnackBar during initialization
                       if (state is Initializing) return;
 
                       if (!_hasShownInitialSnackBar) {

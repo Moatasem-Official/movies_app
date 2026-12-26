@@ -51,13 +51,13 @@ class DiscoverMoviesScreen extends StatelessWidget {
           child: BlocBuilder<DiscoverMoviesCubit, MoviesModuleStates>(
             builder: (context, state) {
               return state.whenOrNull(
-                    /// 🟡 الحالة الافتراضية (Idle)
+                    /// Idle state
                     idle: () => const SizedBox.shrink(),
 
-                    /// 🟢 أثناء التحميل
+                    /// Loading state
                     loading: () => _buildLoadingState(isDisconnected),
 
-                    /// 🔴 عند الخطأ
+                    /// Error state
                     error: (failure) {
                       if (failure.message == "No Internet and No Cached Data") {
                         return const CustomNoInternetWidget();
@@ -67,7 +67,7 @@ class DiscoverMoviesScreen extends StatelessWidget {
                               style: const TextStyle(color: Colors.red)));
                     },
 
-                    /// ✅ عند تحميل البيانات
+                    /// Loaded state
                     loaded: (moviesCategories) =>
                         _buildGenresGrid(moviesCategories),
                   ) ??
@@ -79,7 +79,7 @@ class DiscoverMoviesScreen extends StatelessWidget {
     );
   }
 
-  /// 🟢 ويدجت التحميل (Skeleton أو No Internet بعد تأخير)
+  /// Loading widget (skeleton grid or No Internet view after a short delay)
   Widget _buildLoadingState(bool isDisconnected) {
     if (isDisconnected) {
       return FutureBuilder(
@@ -95,7 +95,7 @@ class DiscoverMoviesScreen extends StatelessWidget {
     return _buildSkeletonGrid();
   }
 
-  /// 🟢 ويدجت الشبكة السكلتونية أثناء التحميل
+  /// Skeleton grid displayed while loading genres
   Widget _buildSkeletonGrid() {
     return GridView.builder(
       gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
@@ -108,7 +108,7 @@ class DiscoverMoviesScreen extends StatelessWidget {
     );
   }
 
-  /// ✅ ويدجت عرض التصنيفات بعد التحميل
+  /// Genres grid displayed once data is loaded
   Widget _buildGenresGrid(dynamic moviesCategories) {
     return GridView.builder(
       gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(

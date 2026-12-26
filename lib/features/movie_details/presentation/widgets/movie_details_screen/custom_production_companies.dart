@@ -35,7 +35,7 @@ class CustomProductionCompanies extends StatelessWidget {
                     )),
               )
             : SizedBox(
-                height: 80, // ارتفاع محدد للقائمة الأفقية
+                height: 80, // Fixed height for the horizontal list
                 child: ListView.builder(
                   physics: const BouncingScrollPhysics(),
                   shrinkWrap: true,
@@ -50,18 +50,18 @@ class CustomProductionCompanies extends StatelessWidget {
                       padding: const EdgeInsets.all(8),
                       decoration: BoxDecoration(
                         color: Colors.white
-                            .withValues(alpha: 0.9), // خلفية بيضاء للشعارات
+                            .withValues(alpha: 0.9), // Light background for company logos
                         borderRadius: BorderRadius.circular(8),
                       ),
                       child: Center(
                         child: logoPath != null && logoPath.isNotEmpty
-                            // في حالة وجود شعار
+                            // When logo URL is available
                             ? CachedNetworkImage(
                                 imageUrl:
                                     '${AppConstants.imagePathUrl}$logoPath',
-                                width: 100, // عرض محدد للصورة
+                                width: 100, // Fixed image width
                                 fit: BoxFit.contain,
-                                // لإظهار اسم الشركة كحل بديل في حال فشل تحميل الصورة
+                                // Fallback to company name if the logo image fails to load
                                 errorWidget: (context, error, stackTrace) {
                                   return Center(
                                     child: Text(
@@ -76,7 +76,7 @@ class CustomProductionCompanies extends StatelessWidget {
                                   );
                                 },
                               )
-                            // في حالة عدم وجود شعار، نعرض الاسم
+                            // Fallback to company name when no logo is provided
                             : SizedBox(
                                 width: 100,
                                 child: Center(

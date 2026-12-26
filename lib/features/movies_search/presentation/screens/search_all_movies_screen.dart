@@ -205,23 +205,23 @@ class _SearchAllMoviesScreenState extends State<SearchAllMoviesScreen>
       orElse: () => false,
     );
 
-    // لو مفيش نت && مفيش أي بيانات في الكيوبت
+    // 1. Offline with no previously loaded data in the cubit
     if (isDisconnected && moviesSearchState is Loading) {
       return const CustomNoInternetWidget();
     }
 
-    // 🟢 2- لو النت قاطع واليوزر بيبحث لأول مرة
+    // 2. Offline while the user performs an initial search
     if (isDisconnected && _isSearching && moviesSearchState is Loading) {
       return const CustomNoInternetWidget();
     }
 
-    // 🟢 3- لو النت قاطع أثناء pagination → متعرضش NoInternet كامل، خليك على اللي موجود
+    // 3. Offline during pagination: keep showing existing results instead of full NoInternet screen
     if (isDisconnected && _isLoadingMore && moviesSearchState is Paginated) {
       return CustomSearchMoviesGridResult(
         movies: (moviesSearchState as Paginated).movies,
         fadeAnimation: _animationController,
         scrollController: _scrollController,
-        showLoading: false, // ماتعرضش لودنج تحت
+        showLoading: false, // Hide bottom pagination loader
       );
     }
 

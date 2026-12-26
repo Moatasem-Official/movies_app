@@ -11,11 +11,11 @@ class CustomPrimaryInfo extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Wrap(
-      spacing: 16.0, // المسافة الأفقية بين العناصر
-      runSpacing: 8.0, // المسافة الرأسية في حالة النزول لسطر جديد
+      spacing: 16.0, // Horizontal spacing between items
+      runSpacing: 8.0, // Vertical spacing when wrapping to a new line
       crossAxisAlignment: WrapCrossAlignment.center,
       children: [
-        // السنة
+        // Release year
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
           decoration: BoxDecoration(
@@ -31,13 +31,13 @@ class CustomPrimaryInfo extends StatelessWidget {
             ),
           ),
         ),
-        // التقييم
+        // Rating
         CustomIconText(
           icon: Icons.star_rounded,
           text: '${movieDetailsEntity.voteAverage.toStringAsFixed(1)}/10',
           iconColor: Colors.amber,
         ),
-        // المدة
+        // Runtime
         CustomIconText(
           icon: Icons.timer_outlined,
           text: AppHelpers.formatRuntime(movieDetailsEntity.runtime),

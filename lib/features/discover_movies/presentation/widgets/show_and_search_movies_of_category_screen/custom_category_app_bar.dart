@@ -28,7 +28,7 @@ class CustomCategoryAppBar extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           const SizedBox(height: 50),
-          // تم استخدام Row لوضع زر الرجوع والعنوان في سطر واحد
+          // Row aligning the back button and category title on the same line
           Row(
             children: [
               IconButton(

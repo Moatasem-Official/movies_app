@@ -15,22 +15,21 @@ abstract class MovieDetailsRemoteDataSource {
   factory MovieDetailsRemoteDataSource(Dio dio, {String baseUrl}) =
       _MovieDetailsRemoteDataSource;
 
-  @GET("movie/{movie_id}?api_key=${AppConstants.kApiKey}")
+  @GET("movie/{movie_id}")
   Future<MovieDetailsModel> getMovieDetails(@Path("movie_id") int movieId);
 
-  @GET(
-      "movie/{movie_id}/similar?api_key=${AppConstants.kApiKey}&language=en-US&page={page}")
+  @GET("movie/{movie_id}/similar?language=en-US&page={page}")
   Future<DisplayDifferentMoviesTypesModel> getSimilarMovies({
     @Path("movie_id") required int movieId,
     @Query("page") int page = 1,
   });
 
-  @GET("movie/{movie_id}/videos?api_key=${AppConstants.kApiKey}")
+  @GET("movie/{movie_id}/videos")
   Future<MovieVideosModel> getMovieVideos(@Path("movie_id") int movieId);
 
-  @GET("movie/{movie_id}/credits?api_key=${AppConstants.kApiKey}")
+  @GET("movie/{movie_id}/credits")
   Future<MovieCreditsModel> getMovieCredits(@Path("movie_id") int movieId);
 
-  @GET("movie/{movie_id}/images?api_key=${AppConstants.kApiKey}")
+  @GET("movie/{movie_id}/images")
   Future<MovieImagesModel> getMovieImages(@Path("movie_id") int movieId);
 }

@@ -25,11 +25,11 @@ class PopularMoviesCubit extends Cubit<MoviesModuleStates<List<ResultEntity>>> {
   }
 
   Future<void> _loadFromCacheIfOffline() async {
-    // هنا تتحقق من الانترنت قبل تحميل الكاش
-    // لو offline => نجيب الكاش
+    // Check network connectivity before falling back to cache
+    // When offline, load cached movies
     final cachedResult = await getPopularCachedMoviesUseCase();
     cachedResult.fold(
-      (failure) => emit(const Idle()), // مفيش كاش
+      (failure) => emit(const Idle()), // No cached data available
       (movies) {
         if (movies.results.isNotEmpty) {
           emit(MoviesModuleStates.loaded(movies.results));

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
 import '../../../discover_movies/presentation/screens/discover_movies_screen.dart';
 import 'movies_home_screen.dart';
 import '../../../movies_search/presentation/screens/search_all_movies_screen.dart';
@@ -55,7 +54,7 @@ class _AppHomeScreenState extends State<AppHomeScreen> {
         navigationBarButtons: <NavigationBarButton>[
           NavigationBarButton(
             text: S.of(context).home,
-            icon: MdiIcons.home,
+            icon: Icons.home,
             backgroundGradient: const LinearGradient(
               colors: [Color(0xFF0f2027), Color(0xFF203a43), Color(0xFF2c5364)],
               begin: Alignment.topLeft,
@@ -64,7 +63,7 @@ class _AppHomeScreenState extends State<AppHomeScreen> {
           ),
           NavigationBarButton(
             text: S.of(context).search,
-            icon: MdiIcons.magnify,
+            icon: Icons.search,
             backgroundGradient: const LinearGradient(
               colors: [Color(0xFF232526), Color(0xFF414345)],
               begin: Alignment.topRight,

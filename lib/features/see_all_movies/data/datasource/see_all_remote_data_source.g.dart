@@ -6,7 +6,7 @@ part of 'see_all_remote_data_source.dart';
 // RetrofitGenerator
 // **************************************************************************
 
-// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element
+// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unused_element_parameter
 
 class _SeeAllRemoteDataSource implements SeeAllRemoteDataSource {
   _SeeAllRemoteDataSource(
@@ -39,7 +39,7 @@ class _SeeAllRemoteDataSource implements SeeAllRemoteDataSource {
     )
         .compose(
           _dio.options,
-          '/movie/${movieType}?api_key=0c0c7744db435d591d976e6422a9ef8e&language=en-US&page=${page}',
+          '/movie/${movieType}?language=en-US&page=${page}',
           queryParameters: queryParameters,
           data: _data,
         )
@@ -75,7 +75,7 @@ class _SeeAllRemoteDataSource implements SeeAllRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/${movieId}/similar?api_key=0c0c7744db435d591d976e6422a9ef8e&language=en-US&page={page}',
+          'movie/${movieId}/similar?language=en-US&page={page}',
           queryParameters: queryParameters,
           data: _data,
         )

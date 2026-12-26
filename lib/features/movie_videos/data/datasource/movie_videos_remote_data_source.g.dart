@@ -6,7 +6,7 @@ part of 'movie_videos_remote_data_source.dart';
 // RetrofitGenerator
 // **************************************************************************
 
-// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element
+// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unused_element_parameter
 
 class _MovieVideosRemoteDataSource implements MovieVideosRemoteDataSource {
   _MovieVideosRemoteDataSource(
@@ -36,7 +36,7 @@ class _MovieVideosRemoteDataSource implements MovieVideosRemoteDataSource {
     )
         .compose(
           _dio.options,
-          '/movie/${movieId}/videos?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          '/movie/${movieId}/videos',
           queryParameters: queryParameters,
           data: _data,
         )

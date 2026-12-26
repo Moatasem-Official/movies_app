@@ -16,12 +16,12 @@ class DiscoverMoviesCubit
   }
 
   Future<void> _loadFromCacheIfOffline() async {
-    // هنا تتحقق من الانترنت قبل تحميل الكاش
-    // لو offline => نجيب الكاش
+    // Check network connectivity before falling back to cache
+    // When offline, load cached categories
     final cachedResult = await getCachedDiscoverMoviesUseCase();
     cachedResult.fold(
       (failure) => emit(const Error(
-          CacheFailure("No Internet and No Cached Data"))), // مفيش كاش
+          CacheFailure("No Internet and No Cached Data"))), // No cached data available
       (categories) {
         if (categories.genres.isNotEmpty) {
           emit(MoviesModuleStates.loaded(categories));

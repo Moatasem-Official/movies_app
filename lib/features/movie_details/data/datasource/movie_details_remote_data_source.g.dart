@@ -6,7 +6,7 @@ part of 'movie_details_remote_data_source.dart';
 // RetrofitGenerator
 // **************************************************************************
 
-// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element
+// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unused_element_parameter
 
 class _MovieDetailsRemoteDataSource implements MovieDetailsRemoteDataSource {
   _MovieDetailsRemoteDataSource(
@@ -36,7 +36,7 @@ class _MovieDetailsRemoteDataSource implements MovieDetailsRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/${movieId}?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          'movie/${movieId}',
           queryParameters: queryParameters,
           data: _data,
         )
@@ -72,7 +72,7 @@ class _MovieDetailsRemoteDataSource implements MovieDetailsRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/${movieId}/similar?api_key=0c0c7744db435d591d976e6422a9ef8e&language=en-US&page={page}',
+          'movie/${movieId}/similar?language=en-US&page={page}',
           queryParameters: queryParameters,
           data: _data,
         )
@@ -105,7 +105,7 @@ class _MovieDetailsRemoteDataSource implements MovieDetailsRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/${movieId}/videos?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          'movie/${movieId}/videos',
           queryParameters: queryParameters,
           data: _data,
         )
@@ -138,7 +138,7 @@ class _MovieDetailsRemoteDataSource implements MovieDetailsRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/${movieId}/credits?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          'movie/${movieId}/credits',
           queryParameters: queryParameters,
           data: _data,
         )
@@ -171,7 +171,7 @@ class _MovieDetailsRemoteDataSource implements MovieDetailsRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/${movieId}/images?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          'movie/${movieId}/images',
           queryParameters: queryParameters,
           data: _data,
         )

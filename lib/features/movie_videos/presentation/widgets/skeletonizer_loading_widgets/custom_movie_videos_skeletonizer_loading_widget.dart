@@ -21,7 +21,7 @@ class CustomMovieVideosSkeletonizerLoadingWidget extends StatelessWidget {
           ),
           child: Row(
             children: [
-              // صورة الفيديو
+              // Video thumbnail placeholder
               Container(
                 margin: const EdgeInsets.all(10),
                 width: 120,
@@ -33,7 +33,7 @@ class CustomMovieVideosSkeletonizerLoadingWidget extends StatelessWidget {
                 ),
               ),
 
-              // تفاصيل الفيديو
+              // Video metadata placeholders
               Expanded(
                 child: Padding(
                   padding: const EdgeInsetsDirectional.symmetric(
@@ -42,7 +42,7 @@ class CustomMovieVideosSkeletonizerLoadingWidget extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      // العنوان
+                      // Title placeholder
                       CustomSkeletonizerVideosBon(
                         width: 150,
                         height: 16,
@@ -50,7 +50,7 @@ class CustomMovieVideosSkeletonizerLoadingWidget extends StatelessWidget {
                       ),
                       const Spacer(),
 
-                      // النوع
+                      // Video type placeholder
                       Row(
                         children: [
                           CustomSkeletonizerVideosBon(
@@ -67,7 +67,7 @@ class CustomMovieVideosSkeletonizerLoadingWidget extends StatelessWidget {
                       ),
                       const SizedBox(height: 8),
 
-                      // التاريخ + الانديكاتور
+                      // Publish date and playing indicator placeholders
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
@@ -85,7 +85,7 @@ class CustomMovieVideosSkeletonizerLoadingWidget extends StatelessWidget {
                               ),
                             ],
                           ),
-                          // مكان الانديكاتور (ال gif الحقيقي)
+                          // Playing indicator placeholder (matches active GIF indicator)
                           CustomSkeletonizerVideosBon(
                             width: 50,
                             height: 20,

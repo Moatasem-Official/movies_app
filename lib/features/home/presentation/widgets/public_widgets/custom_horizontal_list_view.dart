@@ -62,7 +62,7 @@ class CustomHorizontalListView<
                           itemBuilder: (context, index) {
                             return Stack(
                               children: [
-                                // البوستر placeholder
+                                // Poster placeholder
                                 Padding(
                                   padding: const EdgeInsets.symmetric(
                                       horizontal: 10),
@@ -72,7 +72,7 @@ class CustomHorizontalListView<
                                     borderRadius: BorderRadius.circular(10),
                                   ),
                                 ),
-                                // الدايرة placeholder فوق البوستر
+                                // Watchlist button placeholder above poster
                                 const Positioned(
                                   top: 5,
                                   left: 15,
@@ -188,7 +188,7 @@ class CustomHorizontalListView<
       orElse: () => false,
     );
 
-    // ✅ لو مفيش نت والكاش فاضي لكل الـ cubits
+    // Show offline state when disconnected and all cubits have empty cache
     bool isAllEmptyOrIdle(MoviesModuleStates s) =>
         s is Idle || s is Error || (s is Loaded && s.movies.isEmpty);
 

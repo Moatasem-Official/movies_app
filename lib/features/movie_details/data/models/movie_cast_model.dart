@@ -1,3 +1,4 @@
+// ignore_for_file: overridden_fields
 import 'package:freezed_annotation/freezed_annotation.dart';
 import '../../domain/entities/movie_cast_entity.dart';
 

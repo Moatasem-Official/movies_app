@@ -183,13 +183,13 @@ class _ShowAndSearchMoviesOfCategoryScreenState
                               ConnectionState.done) {
                             return const CustomNoInternetWidget();
                           }
-                          // لحد ما يخلص الـ 3 ثواني، يفضل skeleton
+                          // Keep showing skeleton until the 3-second delay completes
                           return const CustomCategoryMoviesSkeletonizerLoadingWidget();
                         },
                       );
                     }
 
-                    // لو في نت، رجع اللودنج العادي
+                    // When online, show the standard skeleton loading state
                     return const CustomCategoryMoviesSkeletonizerLoadingWidget();
                   },
                   error: (failure) => Center(
@@ -244,23 +244,23 @@ class _ShowAndSearchMoviesOfCategoryScreenState
 
     final categoryMoviesState = context.watch<CategoryMoviesCubit>().state;
 
-    // 🟢 1- لو النت قاطع ومافيش أي بيانات قبل كده
+    // 1. Offline with no previously loaded data
     if (isDisconnected && categoryMoviesState is Idle) {
       return const CustomNoInternetWidget();
     }
 
-    // 🟢 2- لو النت قاطع واليوزر بيبحث لأول مرة
+    // 2. Offline while the user performs an initial search
     if (isDisconnected && isSearching && categoryMoviesState is Loading) {
       return const CustomNoInternetWidget();
     }
 
-    // 🟢 3- لو النت قاطع أثناء pagination → متعرضش NoInternet كامل، خليك على اللي موجود
+    // 3. Offline during pagination: keep showing existing results instead of full NoInternet screen
     if (isDisconnected && isLoadingMore && categoryMoviesState is Paginated) {
       return CustomSearchMoviesGridResult(
         movies: (categoryMoviesState as Paginated).movies,
         fadeAnimation: animationController,
         scrollController: scrollController,
-        showLoading: false, // ماتعرضش لودنج تحت
+        showLoading: false, // Hide bottom pagination loader
       );
     }
 

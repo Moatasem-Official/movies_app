@@ -1,3 +1,4 @@
+// ignore_for_file: overridden_fields
 import 'package:json_annotation/json_annotation.dart';
 import 'movie_cast_model.dart';
 import 'movie_crew_model.dart';

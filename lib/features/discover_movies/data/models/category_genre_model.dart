@@ -1,3 +1,4 @@
+// ignore_for_file: overridden_fields
 import 'package:freezed_annotation/freezed_annotation.dart';
 import '../../domain/entities/category_genre_entity.dart';
 part 'category_genre_model.g.dart';

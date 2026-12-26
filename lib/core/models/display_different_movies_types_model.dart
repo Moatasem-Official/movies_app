@@ -1,3 +1,4 @@
+// ignore_for_file: overridden_fields
 import 'package:freezed_annotation/freezed_annotation.dart';
 import '../entities/display_different_movies_types_entity.dart';
 import 'dates_model.dart';

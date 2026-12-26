@@ -6,7 +6,7 @@ part of 'discover_movies_remote_data_source.dart';
 // RetrofitGenerator
 // **************************************************************************
 
-// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element
+// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unused_element_parameter
 
 class _DiscoverMoviesRemoteDataSource
     implements DiscoverMoviesRemoteDataSource {
@@ -37,7 +37,7 @@ class _DiscoverMoviesRemoteDataSource
     )
         .compose(
           _dio.options,
-          'genre/movie/list?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          'genre/movie/list',
           queryParameters: queryParameters,
           data: _data,
         )
@@ -73,7 +73,7 @@ class _DiscoverMoviesRemoteDataSource
     )
         .compose(
           _dio.options,
-          'discover/movie?api_key=0c0c7744db435d591d976e6422a9ef8e&with_genres=${genreId}&language=en-US&page=${page}',
+          'discover/movie?with_genres=${genreId}&language=en-US&page=${page}',
           queryParameters: queryParameters,
           data: _data,
         )

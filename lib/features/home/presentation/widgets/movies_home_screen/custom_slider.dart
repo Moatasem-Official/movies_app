@@ -182,7 +182,7 @@ class CustomSlider<C extends Cubit<MoviesModuleStates<List<ResultEntity>>>>
       orElse: () => false,
     );
 
-    // ✅ لو مفيش نت والكاش فاضي لكل الـ cubits
+    // Show offline state when disconnected and all cubits have empty cache
     bool isAllEmptyOrIdle(MoviesModuleStates s) =>
         s is Idle || s is Error || (s is Loaded && s.movies.isEmpty);
 

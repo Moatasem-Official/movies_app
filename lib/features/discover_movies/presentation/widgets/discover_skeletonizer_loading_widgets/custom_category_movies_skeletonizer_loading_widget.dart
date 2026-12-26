@@ -27,14 +27,14 @@ class CustomCategoryMoviesSkeletonizerLoadingWidget extends StatelessWidget {
               child: Stack(
                 fit: StackFit.expand,
                 children: [
-                  // Placeholder للبوستر
+                  // Poster placeholder
                   Container(
                     decoration: BoxDecoration(
-                      color: Colors.grey.shade900, // لون قريب للكارد النهائي
+                      color: Colors.grey.shade900, // Color matching the final movie card
                       borderRadius: BorderRadius.circular(15.0),
                     ),
                   ),
-                  // Gradient افتراضي مثل الكارد النهائي
+                  // Default gradient overlay matching the final movie card
                   Container(
                     decoration: BoxDecoration(
                       gradient: LinearGradient(

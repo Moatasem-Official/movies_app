@@ -7,7 +7,6 @@ import 'network_state.dart';
 class NetworkCubit extends Cubit<NetworkState> {
   StreamSubscription<InternetStatus>? _internetSub;
   Timer? _debounceTimer;
-  String _lastConnectionType = "none";
 
   NetworkCubit() : super(const NetworkState.initializing()) {
     _initialize();
@@ -19,7 +18,7 @@ class NetworkCubit extends Cubit<NetworkState> {
     await _checkAndEmitStatus();
 
     _internetSub = InternetConnection().onStatusChange.listen((status) async {
-      // ⏳ Debounce لتجنب التغييرات اللحظية
+      // Debounce to avoid rapid transient status changes
       _debounceTimer?.cancel();
       _debounceTimer = Timer(const Duration(milliseconds: 800), () async {
         await _checkAndEmitStatus();
@@ -32,7 +31,6 @@ class NetworkCubit extends Cubit<NetworkState> {
     final type = connectivityResult.isNotEmpty
         ? _mapConnectivityToType(connectivityResult.first)
         : "none";
-    _lastConnectionType = type;
 
     final hasInternet = await InternetConnection().hasInternetAccess;
 
@@ -40,7 +38,7 @@ class NetworkCubit extends Cubit<NetworkState> {
         ? NetworkState.connected(type)
         : const NetworkState.disconnected();
 
-    // ✅ منعملش emit لنفس الحالة لتجنب تكرار SnackBars
+    // Avoid emitting the same state to prevent duplicate SnackBars
     if (state.runtimeType != newState.runtimeType ||
         (state is Connected && (state as Connected).connectionType != type)) {
       emit(newState);

@@ -42,6 +42,6 @@ String getGenreName(BuildContext context, String genre) {
     case 'Western':
       return S.of(context).western;
     default:
-      return genre; // fallback لو مش لاقي
+      return genre; // Fallback to raw genre name if no localization key matches
   }
 }

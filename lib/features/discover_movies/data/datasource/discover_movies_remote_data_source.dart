@@ -11,11 +11,10 @@ abstract class DiscoverMoviesRemoteDataSource {
   factory DiscoverMoviesRemoteDataSource(Dio dio, {String baseUrl}) =
       _DiscoverMoviesRemoteDataSource;
 
-  @GET('genre/movie/list?api_key=${AppConstants.kApiKey}')
+  @GET('genre/movie/list')
   Future<MoviesCategoriesModel> getDiscoverMovies();
 
-  @GET(
-      'discover/movie?api_key=${AppConstants.kApiKey}&with_genres={genre_id}&language=en-US&page={page}')
+  @GET('discover/movie?with_genres={genre_id}&language=en-US&page={page}')
   Future<DisplayDifferentMoviesTypesModel> getcategoryMovies(
       {@Path('genre_id') required int genreId, @Path('page') int page = 1});
 }

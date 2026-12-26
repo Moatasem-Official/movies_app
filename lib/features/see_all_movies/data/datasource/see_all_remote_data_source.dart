@@ -11,15 +11,14 @@ abstract class SeeAllRemoteDataSource {
       _SeeAllRemoteDataSource;
 
   @GET(
-    '/movie/{movie_type}?api_key=${AppConstants.kApiKey}&language=en-US&page={page}',
+    '/movie/{movie_type}?language=en-US&page={page}',
   )
   Future<DisplayDifferentMoviesTypesModel> getSeeAllMovies({
     @Path("movie_type") required String movieType,
     @Path("page") int page = 1,
   });
 
-  @GET(
-      "movie/{movie_id}/similar?api_key=${AppConstants.kApiKey}&language=en-US&page={page}")
+  @GET("movie/{movie_id}/similar?language=en-US&page={page}")
   Future<DisplayDifferentMoviesTypesModel> getSimilarMovies({
     @Path("movie_id") required int movieId,
     @Query("page") int page = 1,

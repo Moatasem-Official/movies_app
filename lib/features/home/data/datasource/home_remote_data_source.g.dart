@@ -6,7 +6,7 @@ part of 'home_remote_data_source.dart';
 // RetrofitGenerator
 // **************************************************************************
 
-// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element
+// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unused_element_parameter
 
 class _HomeRemoteDataSource implements HomeRemoteDataSource {
   _HomeRemoteDataSource(
@@ -37,7 +37,7 @@ class _HomeRemoteDataSource implements HomeRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/now_playing?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          'movie/now_playing',
           queryParameters: queryParameters,
           data: _data,
         )
@@ -71,7 +71,7 @@ class _HomeRemoteDataSource implements HomeRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/popular?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          'movie/popular',
           queryParameters: queryParameters,
           data: _data,
         )
@@ -105,7 +105,7 @@ class _HomeRemoteDataSource implements HomeRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/top_rated?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          'movie/top_rated',
           queryParameters: queryParameters,
           data: _data,
         )
@@ -139,7 +139,7 @@ class _HomeRemoteDataSource implements HomeRemoteDataSource {
     )
         .compose(
           _dio.options,
-          'movie/upcoming?api_key=0c0c7744db435d591d976e6422a9ef8e',
+          'movie/upcoming',
           queryParameters: queryParameters,
           data: _data,
         )

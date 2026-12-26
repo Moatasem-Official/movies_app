@@ -1,5 +1,7 @@
 import 'package:dio/dio.dart';
+import 'package:flutter/foundation.dart';
 import 'package:get_it/get_it.dart';
+import 'app_constants.dart';
 import '../cubits/lang/cubit/locale_cubit.dart';
 import '../cubits/network/cubit/network_cubit.dart';
 import '../cubits/theme/cubit/theme_cubit.dart';
@@ -345,12 +347,31 @@ Future<void> setupMoviesInjection() async {
 Dio getDioInfo() {
   Dio dio = Dio();
   dio.interceptors.add(
+    InterceptorsWrapper(
+      onRequest: (options, handler) {
+        if (AppConstants.kApiKey.isNotEmpty) {
+          final existingKey = options.queryParameters['api_key'];
+          if (existingKey == null || existingKey.toString().isEmpty) {
+            options.queryParameters['api_key'] = AppConstants.kApiKey;
+          }
+        }
+        if (AppConstants.kReadAccessToken.isNotEmpty) {
+          options.headers.putIfAbsent(
+            'Authorization',
+            () => 'Bearer ${AppConstants.kReadAccessToken}',
+          );
+        }
+        handler.next(options);
+      },
+    ),
+  );
+  dio.interceptors.add(
     LogInterceptor(
       requestBody: true,
       responseBody: true,
       error: true,
       request: true,
-      logPrint: (object) => print(object),
+      logPrint: (object) => debugPrint(object.toString()),
       requestHeader: true,
       responseHeader: true,
     ),

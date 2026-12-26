@@ -1,3 +1,4 @@
+// ignore_for_file: overridden_fields
 import 'package:json_annotation/json_annotation.dart';
 import 'category_genre_model.dart';
 import '../../domain/entities/movies_categories_entity.dart';

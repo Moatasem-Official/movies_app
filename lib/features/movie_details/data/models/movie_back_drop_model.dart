@@ -1,3 +1,4 @@
+// ignore_for_file: overridden_fields
 import 'package:freezed_annotation/freezed_annotation.dart';
 import '../../domain/entities/movie_back_drop_entity.dart';
 part 'movie_back_drop_model.g.dart';

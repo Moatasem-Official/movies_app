@@ -19,13 +19,13 @@ class SkeletonGenreCard extends StatelessWidget {
             DiscoverBone.circle(
                 size: 50,
                 borderRadius:
-                    BorderRadius.all(Radius.circular(10))), // هنا مش const
+                    BorderRadius.all(Radius.circular(10))), // Non-const border radius
             SizedBox(height: 10),
             DiscoverBone(
                 width: 80,
                 height: 20,
                 borderRadius:
-                    BorderRadius.all(Radius.circular(10))), // هنا مش const
+                    BorderRadius.all(Radius.circular(10))), // Non-const border radius
           ],
         ),
       ),

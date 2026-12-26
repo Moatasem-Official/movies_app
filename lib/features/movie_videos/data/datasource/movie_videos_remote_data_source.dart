@@ -11,6 +11,6 @@ abstract class MovieVideosRemoteDataSource {
   factory MovieVideosRemoteDataSource(Dio dio, {String baseUrl}) =
       _MovieVideosRemoteDataSource;
 
-  @GET('/movie/{movie_id}/videos?api_key=${AppConstants.kApiKey}')
+  @GET('/movie/{movie_id}/videos')
   Future<MovieVideosModel> getMovieVideos(@Path('movie_id') int movieId);
 }

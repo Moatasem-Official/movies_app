@@ -14,7 +14,7 @@ class CustomActionsAndStatus extends StatelessWidget {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        // الحالة
+        // Release status
         Text(
           movieDetailsEntity.status,
           style: TextStyle(
@@ -24,7 +24,7 @@ class CustomActionsAndStatus extends StatelessWidget {
             letterSpacing: 1.2,
           ),
         ),
-        // زر الإضافة للمفضلة
+        // Watchlist toggle button
         BlocBuilder<AddMovieToWatchListAsLocalDataCubit,
             AddMovieToWatchListAsLocalDataState>(
           builder: (context, state) {

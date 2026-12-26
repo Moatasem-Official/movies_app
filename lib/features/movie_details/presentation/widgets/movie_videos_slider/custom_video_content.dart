@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
 import '../../../../../core/entities/movie_videos_entity.dart';
 import 'custom_video_info.dart';
 import '../../../../../core/utils/app_helpers.dart';
@@ -44,7 +43,7 @@ class CustomVideoContent extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               CustomVideoInfo(
-                icon: MdiIcons.tagOutline,
+                icon: Icons.local_offer_outlined,
                 text: video[index].type,
               ),
               CustomVideoInfo(

@@ -21,19 +21,19 @@ class CustomSubTitleDetails extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // الجزء الأول: المعلومات الأساسية (سنة، تقييم، مدة)
+            // Section 1: Primary info (release year, rating, runtime)
             CustomPrimaryInfo(movieDetailsEntity: movieDetailsEntity),
             const SizedBox(height: 20),
 
-            // الجزء الثاني: زر الإضافة للمفضلة والحالة
+            // Section 2: Watchlist toggle button and release status
             CustomActionsAndStatus(movieDetailsEntity: movieDetailsEntity),
             const SizedBox(height: 20),
 
-            // فاصل بصري
+            // Visual divider
             Divider(color: Colors.white.withValues(alpha: 0.2), thickness: 1),
             const SizedBox(height: 20),
 
-            // الجزء الثالث: جدول الإحصائيات (ميزانية، إيرادات، إلخ)
+            // Section 3: Statistics table (budget, revenue, etc.)
             CustomStatsTable(movieDetailsEntity: movieDetailsEntity),
             const SizedBox(height: 20),
 
@@ -42,7 +42,7 @@ class CustomSubTitleDetails extends StatelessWidget {
             ),
             const SizedBox(height: 20),
 
-            // الجزء الرابع: قائمة بالـ Chips (الدول واللغات)
+            // Section 4: Chip lists (production countries and spoken languages)
             CustomChipList(
               title: S.of(context).productionCountries,
               items: movieDetailsEntity.productionCountries
