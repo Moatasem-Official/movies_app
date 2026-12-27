@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/repo-banner.svg" alt="Movify — Movies App Banner" width="100%" />
   <br /><br />
-  <img src="assets/logo/Grey_Orange_Minimalist_Film_Production_Logo-removebg-preview.png" width="200" alt="Movify Logo"/>
+  <img src="assets/logo/Grey%20Orange%20Minimalist%20Film%20Production%20Logo_3.png" width="160" alt="Movify Official Logo" />
   <br /><br />
   <a href="https://github.com/Moatasem-Official/movies_app/actions/workflows/flutter-ci.yml">
     <img src="https://github.com/Moatasem-Official/movies_app/actions/workflows/flutter-ci.yml/badge.svg" alt="Flutter CI" />
@@ -101,43 +101,51 @@ lib/
 
 ## Screenshots
 
-<table>
-<tr>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-37-16-94_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 1"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-37-41-94_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 2"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-37-49-42_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 3"/></td>
-</tr>
-<tr>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-02-20_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 4"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-29-53_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 5"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-38-48_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 6"/></td>
-</tr>
-<tr>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-47-79_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 7"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-56-67_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 8"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-06-92_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 9"/></td>
-</tr>
-<tr>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-12-32_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 10"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-21-15_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 11"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-25-63_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 12"/></td>
-</tr>
-<tr>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-37-50_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 13"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-50-17_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 14"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-03-84_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 15"/></td>
-</tr>
-<tr>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-08-27_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 16"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-13-35_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 17"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-24-42_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 18"/></td>
-</tr>
-<tr>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-44-25_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 19"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-41-07-61_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 20"/></td>
-<td align="center"><img src="screenshots/Movify/Screenshot_2026-07-14-17-32-06-52_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="220" alt="Movify Screenshot 21"/></td>
-</tr>
-</table>
+<details>
+<summary>View Movify App Screenshots (21 Screens)</summary>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-37-16-94_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 1" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-37-41-94_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 2" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-37-49-42_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 3" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-02-20_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 4" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-29-53_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 5" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-38-48_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 6" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-47-79_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 7" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-38-56-67_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 8" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-06-92_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 9" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-12-32_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 10" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-21-15_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 11" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-25-63_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 12" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-37-50_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 13" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-39-50-17_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 14" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-03-84_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 15" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-08-27_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 16" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-13-35_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 17" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-24-42_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 18" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-40-44-25_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 19" /></td>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2025-11-18-15-41-07-61_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 20" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="screenshots/Movify/Screenshot_2026-07-14-17-32-06-52_ffb24771ffbe79e76e53d8f0c00c36e0.jpg" width="180" alt="Movify Screenshot 21" /></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </table>
+</div>
+
+</details>
 
 ---
 
@@ -172,4 +180,4 @@ lib/
 ## Author
 
 **Moatasem Nagy** — Mobile Software Engineer (Flutter · Dart · iOS & Android)  
-[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · `moatasemnagy3@gmail.com`
+[GitHub](https://github.com/Moatasem-Official) · [LinkedIn](https://www.linkedin.com/in/eng-moatasem-nagy/) · [moatasemnagy3@gmail.com](mailto:moatasemnagy3@gmail.com)
